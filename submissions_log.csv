@@ -1,0 +1,5 @@
+timestamp,phase,config,val_psnr,expected_kaggle_psnr,csv_path
+2026-05-19T11:48:00.391161Z,phase1_baseline,"NAFNet-width64 + TLC, single-forward, no TTA, amp=True",41.07220147195117,41.07220147195117,/home/luluboy/projects/vrdl_final/submissions/SubmitSrgb_phase1_baseline.csv
+2026-05-19T12:09:55.752408Z,phase2,NAFNet-w64+TLC+TTA8,42.42443563408521,40.5,/home/luluboy/projects/vrdl_final/submissions/SubmitSrgb_phase2_tta8.csv
+2026-05-19T13:08:41.305235Z,phase3_ensemble,"NAFNet-w64+TLC + Restormer + CGNet+TLC, weights=(0.30,0.40,0.30), bs=32",40.25430668851608,39.55430668851607,/home/luluboy/projects/vrdl_final/submissions/SubmitSrgb_phase3_ensemble.csv
+2026-05-20T14:02:54.156415Z,phase4_ensemble_finetuned,"NAFNet-FT+TLC + Restormer + CGNet+TLC, weights=(0.30,0.40,0.30), bs=32, nafnet_weights=NAFNet_finetune_best.pth",40.25500589044573,39.55500589044573,/home/luluboy/projects/vrdl_final/submissions/SubmitSrgb_phase4_ensemble_finetuned.csv
